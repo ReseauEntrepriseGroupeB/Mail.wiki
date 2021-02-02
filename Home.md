@@ -1,6 +1,3 @@
-1. [Home](https://github.com/Frodon001/2tl2AdminGr9/wiki)
-2. [Analyse sécurité](https://github.com/Frodon001/2tl2AdminGr9/wiki/Analyse-sécurité)
-3. [Sécurité Mise En Place](https://github.com/Frodon001/2tl2AdminGr9/wiki/Sécurité-mis-en-place)
-4. [Architecture](https://github.com/Frodon001/2tl2AdminGr9/wiki/Architecture)
-5. [Installation des Services](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-des-Services)
+
+1. [Installation des Services](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-des-Services)
      * [Installation Mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-MAIL)
