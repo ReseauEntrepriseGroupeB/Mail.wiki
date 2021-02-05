@@ -2,7 +2,7 @@
 1. [Mail Server](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-des-Services)
      * [Installation Mail](https://github.com/Frodon001/2tl2AdminGr9/wiki/Installation-MAIL)
 
-### Voici la première procédure d'installation que nous avions effectué sur nos différents vps : 
+### Voici la procédure d'installation que nous avions effectué sur nos différents vps : 
 
 <details><summary> Liste des Commandes pour l’installation de postfix, dovecot et mysql </summary>
    <p>
