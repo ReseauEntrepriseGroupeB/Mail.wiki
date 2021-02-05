@@ -1,4 +1,3 @@
-## Mise en place de la base de données : 
 
 * ### Créer et build notre image : 
 
