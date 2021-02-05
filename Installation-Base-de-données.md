@@ -14,3 +14,7 @@
 * show tables;
 
 A ce stade-ci, il devrait y avoir ces 3 tables :
+
+<p align="center">
+   <img align="center" src="https://github.com/ReseauEntrepriseGroupeB/Mail/blob/main/documents/databases.png">
+<p/>
