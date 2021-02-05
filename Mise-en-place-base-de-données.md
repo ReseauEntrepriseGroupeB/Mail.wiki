@@ -1,5 +1,17 @@
 ## Mise en place de la base de données : 
 
+* ### Créer et build notre image : 
+
+<p align="center">
+   <img align="center" src="https://github.com/ReseauEntrepriseGroupeB/Mail/blob/main/documents/buildImage.png">
+<p/>
+
+* ### Pull notre image : 
+
+<p align="center">
+   <img align="center" src="https://github.com/ReseauEntrepriseGroupeB/Mail/blob/main/documents/pullImage.png">
+<p/>
+
 * ### Configuration du docker-compose : 
 
 <p align="center">
