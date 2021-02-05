@@ -7,4 +7,3 @@
 ***
 [Mise en place](https://github.com/ReseauEntrepriseGroupeB/Mail/wiki)
  * [Base de données](https://github.com/ReseauEntrepriseGroupeB/Mail/wiki/Mise-en-place-base-de-donn%C3%A9es)
- * [Mail]()
