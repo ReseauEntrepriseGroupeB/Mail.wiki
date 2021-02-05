@@ -1,4 +1,3 @@
-
 * ### Créer et build notre image : 
 
 <p align="center">
